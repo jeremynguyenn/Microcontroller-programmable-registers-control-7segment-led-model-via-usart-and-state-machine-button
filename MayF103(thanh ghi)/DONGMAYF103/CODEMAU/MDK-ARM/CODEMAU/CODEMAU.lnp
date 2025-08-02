@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"codemau\startup_stm32f103xe.o"
+"codemau\main.o"
+"codemau\stm32f1xx_it.o"
+"codemau\stm32f1xx_hal_msp.o"
+"codemau\stm32f1xx_hal_gpio_ex.o"
+"codemau\stm32f1xx_hal_tim.o"
+"codemau\stm32f1xx_hal_tim_ex.o"
+"codemau\stm32f1xx_hal.o"
+"codemau\stm32f1xx_hal_rcc.o"
+"codemau\stm32f1xx_hal_rcc_ex.o"
+"codemau\stm32f1xx_hal_gpio.o"
+"codemau\stm32f1xx_hal_dma.o"
+"codemau\stm32f1xx_hal_cortex.o"
+"codemau\stm32f1xx_hal_pwr.o"
+"codemau\stm32f1xx_hal_flash.o"
+"codemau\stm32f1xx_hal_flash_ex.o"
+"codemau\stm32f1xx_hal_exti.o"
+"codemau\system_stm32f1xx.o"
+--strict --scatter "CODEMAU\CODEMAU.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "CODEMAU.map" -o CODEMAU\CODEMAU.axf
